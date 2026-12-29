@@ -44,7 +44,7 @@ You need a 64-bit PC with Windows 10 or 11. A proper graphics card helps.
 
 There's a separate test version for playing together online, on Windows or Mac. It doesn't replace the normal game, and it keeps its own saves.
 
-[⬇ Two-player for Windows](https://github.com/coreymill05-gif/cozy-game/releases/download/multiplayer-test-1/Cozy-Game-Multiplayer-Windows.zip) · [⬇ Two-player for Mac (Apple chip)](https://github.com/coreymill05-gif/cozy-game/releases/download/multiplayer-test-1/Cozy-Game-Multiplayer-Mac.zip)
+[⬇ Two-player for Windows](https://github.com/coreymill05-gif/cozy-game/releases/download/multiplayer-test-2/Cozy-Game-Multiplayer-Windows.zip) · [⬇ Two-player for Mac (Apple chip)](https://github.com/coreymill05-gif/cozy-game/releases/download/multiplayer-test-2/Cozy-Game-Multiplayer-Mac.zip)
 
 1. Both players open the two-player version. You both need the same one.
 2. One player presses **N**, opens the last tab (the speaker) and chooses **Invite a friend**. A code appears.

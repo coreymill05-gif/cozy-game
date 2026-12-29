@@ -40,6 +40,20 @@ You need a 64-bit PC with Windows 10 or 11. A proper graphics card helps.
 
 **To quit:** Alt + F4. The game saves by itself.
 
+## Two-player test
+
+There's a separate test version for playing together online, on Windows or Mac. It doesn't replace the normal game, and it keeps its own saves.
+
+[⬇ Two-player for Windows](https://github.com/coreymill05-gif/cozy-game/releases/download/multiplayer-test-1/Cozy-Game-Multiplayer-Windows.zip) · [⬇ Two-player for Mac (Apple chip)](https://github.com/coreymill05-gif/cozy-game/releases/download/multiplayer-test-1/Cozy-Game-Multiplayer-Mac.zip)
+
+1. Both players open the two-player version. You both need the same one.
+2. One player presses **N**, opens the last tab (the speaker) and chooses **Invite a friend**. A code appears.
+3. The other player goes to the same tab, types the code and chooses **Visit**.
+
+You share the town, the story, the weather and the chests. You each keep your own bag and clothes. The town is saved on the computer of the player who invited.
+
+On a Mac, the first time you open it you may need to go to **System Settings > Privacy & Security** and choose **Open Anyway**.
+
 ## It's a beta
 
 Expect a few rough edges. If something breaks, [open an issue](https://github.com/coreymill05-gif/cozy-game/issues) and say what you were doing.
